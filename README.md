@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/singhtanya16/leetcode/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/singhtanya16/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/singhtanya16/leetcode/tree/master/0011-container-with-most-water) |
 | [0018-4sum](https://github.com/singhtanya16/leetcode/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/singhtanya16/leetcode/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/singhtanya16/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/singhtanya16/leetcode/tree/master/0011-container-with-most-water) |
 | [0018-4sum](https://github.com/singhtanya16/leetcode/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/singhtanya16/leetcode/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/singhtanya16/leetcode/tree/master/0075-sort-colors) |
@@ -150,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/singhtanya16/leetcode/tree/master/0011-container-with-most-water) |
 | [0334-increasing-triplet-subsequence](https://github.com/singhtanya16/leetcode/tree/master/0334-increasing-triplet-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/singhtanya16/leetcode/tree/master/0410-split-array-largest-sum) |
 | [0605-can-place-flowers](https://github.com/singhtanya16/leetcode/tree/master/0605-can-place-flowers) |
