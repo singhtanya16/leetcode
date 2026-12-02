@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/singhtanya16/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/singhtanya16/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0605-can-place-flowers](https://github.com/singhtanya16/leetcode/tree/master/0605-can-place-flowers) |
+| [0643-maximum-average-subarray-i](https://github.com/singhtanya16/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/singhtanya16/leetcode/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/singhtanya16/leetcode/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/singhtanya16/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -255,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/singhtanya16/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0643-maximum-average-subarray-i](https://github.com/singhtanya16/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/singhtanya16/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Enumeration
 |  |
