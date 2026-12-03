@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/singhtanya16/leetcode/tree/master/0268-missing-number) |
 | [1202-smallest-string-with-swaps](https://github.com/singhtanya16/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/singhtanya16/leetcode/tree/master/1207-unique-number-of-occurrences) |
+| [1657-determine-if-two-strings-are-close](https://github.com/singhtanya16/leetcode/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/singhtanya16/leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/singhtanya16/leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/singhtanya16/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/singhtanya16/leetcode/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/singhtanya16/leetcode/tree/master/0268-missing-number) |
 | [1202-smallest-string-with-swaps](https://github.com/singhtanya16/leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1657-determine-if-two-strings-are-close](https://github.com/singhtanya16/leetcode/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/singhtanya16/leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/singhtanya16/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/singhtanya16/leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -229,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1071-greatest-common-divisor-of-strings](https://github.com/singhtanya16/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1202-smallest-string-with-swaps](https://github.com/singhtanya16/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/singhtanya16/leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1657-determine-if-two-strings-are-close](https://github.com/singhtanya16/leetcode/tree/master/1657-determine-if-two-strings-are-close) |
 | [1768-merge-strings-alternately](https://github.com/singhtanya16/leetcode/tree/master/1768-merge-strings-alternately) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/singhtanya16/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/singhtanya16/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -344,4 +347,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/singhtanya16/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Counting
+|  |
+| ------- |
+| [1657-determine-if-two-strings-are-close](https://github.com/singhtanya16/leetcode/tree/master/1657-determine-if-two-strings-are-close) |
 <!---LeetCode Topics End-->
