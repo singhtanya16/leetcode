@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/singhtanya16/leetcode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/singhtanya16/leetcode/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/singhtanya16/leetcode/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/singhtanya16/leetcode/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/singhtanya16/leetcode/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/singhtanya16/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/singhtanya16/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -383,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0394-decode-string](https://github.com/singhtanya16/leetcode/tree/master/0394-decode-string) |
 | [0735-asteroid-collision](https://github.com/singhtanya16/leetcode/tree/master/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/singhtanya16/leetcode/tree/master/0739-daily-temperatures) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/singhtanya16/leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2390-removing-stars-from-a-string](https://github.com/singhtanya16/leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/singhtanya16/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -390,4 +392,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/singhtanya16/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/singhtanya16/leetcode/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
