@@ -248,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/singhtanya16/leetcode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/singhtanya16/leetcode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/singhtanya16/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/singhtanya16/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/singhtanya16/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Recursion
 |  |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2352-equal-row-and-column-pairs](https://github.com/singhtanya16/leetcode/tree/master/2352-equal-row-and-column-pairs) |
 | [2390-removing-stars-from-a-string](https://github.com/singhtanya16/leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [3360-stone-removal-game](https://github.com/singhtanya16/leetcode/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/singhtanya16/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Tree
 |  |
 | ------- |
@@ -374,4 +376,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/singhtanya16/leetcode/tree/master/0394-decode-string) |
 | [0735-asteroid-collision](https://github.com/singhtanya16/leetcode/tree/master/0735-asteroid-collision) |
 | [2390-removing-stars-from-a-string](https://github.com/singhtanya16/leetcode/tree/master/2390-removing-stars-from-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/singhtanya16/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
