@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/singhtanya16/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1202-smallest-string-with-swaps](https://github.com/singhtanya16/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/singhtanya16/leetcode/tree/master/1207-unique-number-of-occurrences) |
+| [1268-search-suggestions-system](https://github.com/singhtanya16/leetcode/tree/master/1268-search-suggestions-system) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/singhtanya16/leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1352-product-of-the-last-k-numbers](https://github.com/singhtanya16/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/singhtanya16/leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/singhtanya16/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/singhtanya16/leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [1202-smallest-string-with-swaps](https://github.com/singhtanya16/leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1268-search-suggestions-system](https://github.com/singhtanya16/leetcode/tree/master/1268-search-suggestions-system) |
 | [1657-determine-if-two-strings-are-close](https://github.com/singhtanya16/leetcode/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/singhtanya16/leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/singhtanya16/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/singhtanya16/leetcode/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/singhtanya16/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/singhtanya16/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1268-search-suggestions-system](https://github.com/singhtanya16/leetcode/tree/master/1268-search-suggestions-system) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/singhtanya16/leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/singhtanya16/leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/singhtanya16/leetcode/tree/master/1539-kth-missing-positive-number) |
@@ -227,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/singhtanya16/leetcode/tree/master/0023-merge-k-sorted-lists) |
+| [1268-search-suggestions-system](https://github.com/singhtanya16/leetcode/tree/master/1268-search-suggestions-system) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/singhtanya16/leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Merge Sort
 |  |
@@ -252,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0649-dota2-senate](https://github.com/singhtanya16/leetcode/tree/master/0649-dota2-senate) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/singhtanya16/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1202-smallest-string-with-swaps](https://github.com/singhtanya16/leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1268-search-suggestions-system](https://github.com/singhtanya16/leetcode/tree/master/1268-search-suggestions-system) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/singhtanya16/leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1657-determine-if-two-strings-are-close](https://github.com/singhtanya16/leetcode/tree/master/1657-determine-if-two-strings-are-close) |
 | [1768-merge-strings-alternately](https://github.com/singhtanya16/leetcode/tree/master/1768-merge-strings-alternately) |
@@ -407,4 +412,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0739-daily-temperatures](https://github.com/singhtanya16/leetcode/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/singhtanya16/leetcode/tree/master/0901-online-stock-span) |
+## Trie
+|  |
+| ------- |
+| [1268-search-suggestions-system](https://github.com/singhtanya16/leetcode/tree/master/1268-search-suggestions-system) |
 <!---LeetCode Topics End-->
