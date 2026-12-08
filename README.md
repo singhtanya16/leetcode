@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/singhtanya16/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/singhtanya16/leetcode/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/singhtanya16/leetcode/tree/master/0189-rotate-array) |
+| [0216-combination-sum-iii](https://github.com/singhtanya16/leetcode/tree/master/0216-combination-sum-iii) |
 | [0238-product-of-array-except-self](https://github.com/singhtanya16/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/singhtanya16/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/singhtanya16/leetcode/tree/master/0283-move-zeroes) |
@@ -396,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/singhtanya16/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/singhtanya16/leetcode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/singhtanya16/leetcode/tree/master/0039-combination-sum) |
+| [0216-combination-sum-iii](https://github.com/singhtanya16/leetcode/tree/master/0216-combination-sum-iii) |
 ## Bracket Sequences
 |  |
 | ------- |
