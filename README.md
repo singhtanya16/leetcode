@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/singhtanya16/leetcode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2301-match-substring-after-replacement](https://github.com/singhtanya16/leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2352-equal-row-and-column-pairs](https://github.com/singhtanya16/leetcode/tree/master/2352-equal-row-and-column-pairs) |
+| [2542-maximum-subsequence-score](https://github.com/singhtanya16/leetcode/tree/master/2542-maximum-subsequence-score) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/singhtanya16/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/singhtanya16/leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/singhtanya16/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1657-determine-if-two-strings-are-close](https://github.com/singhtanya16/leetcode/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/singhtanya16/leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/singhtanya16/leetcode/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2542-maximum-subsequence-score](https://github.com/singhtanya16/leetcode/tree/master/2542-maximum-subsequence-score) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/singhtanya16/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/singhtanya16/leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/singhtanya16/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/singhtanya16/leetcode/tree/master/0605-can-place-flowers) |
 | [0649-dota2-senate](https://github.com/singhtanya16/leetcode/tree/master/0649-dota2-senate) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/singhtanya16/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2542-maximum-subsequence-score](https://github.com/singhtanya16/leetcode/tree/master/2542-maximum-subsequence-score) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/singhtanya16/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/singhtanya16/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/singhtanya16/leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -278,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/singhtanya16/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [1268-search-suggestions-system](https://github.com/singhtanya16/leetcode/tree/master/1268-search-suggestions-system) |
 | [2336-smallest-number-in-infinite-set](https://github.com/singhtanya16/leetcode/tree/master/2336-smallest-number-in-infinite-set) |
+| [2542-maximum-subsequence-score](https://github.com/singhtanya16/leetcode/tree/master/2542-maximum-subsequence-score) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/singhtanya16/leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Merge Sort
 |  |
