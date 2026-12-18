@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/singhtanya16/leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/singhtanya16/leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/singhtanya16/leetcode/tree/master/0048-rotate-image) |
+| [0062-unique-paths](https://github.com/singhtanya16/leetcode/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/singhtanya16/leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/singhtanya16/leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/singhtanya16/leetcode/tree/master/0268-missing-number) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/singhtanya16/leetcode/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/singhtanya16/leetcode/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/singhtanya16/leetcode/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/singhtanya16/leetcode/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/singhtanya16/leetcode/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/singhtanya16/leetcode/tree/master/0198-house-robber) |
 | [0338-counting-bits](https://github.com/singhtanya16/leetcode/tree/master/0338-counting-bits) |
@@ -602,4 +604,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/singhtanya16/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/singhtanya16/leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
