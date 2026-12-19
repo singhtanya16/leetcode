@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/singhtanya16/leetcode/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/singhtanya16/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/singhtanya16/leetcode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/singhtanya16/leetcode/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/singhtanya16/leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0136-single-number](https://github.com/singhtanya16/leetcode/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/singhtanya16/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -278,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/singhtanya16/leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/singhtanya16/leetcode/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/singhtanya16/leetcode/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/singhtanya16/leetcode/tree/master/0338-counting-bits) |
@@ -480,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/singhtanya16/leetcode/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/singhtanya16/leetcode/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/singhtanya16/leetcode/tree/master/0051-n-queens) |
+| [0078-subsets](https://github.com/singhtanya16/leetcode/tree/master/0078-subsets) |
 | [0216-combination-sum-iii](https://github.com/singhtanya16/leetcode/tree/master/0216-combination-sum-iii) |
 ## Bracket Sequences
 |  |
