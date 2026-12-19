@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/singhtanya16/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/singhtanya16/leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/singhtanya16/leetcode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/singhtanya16/leetcode/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/singhtanya16/leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0136-single-number](https://github.com/singhtanya16/leetcode/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/singhtanya16/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/singhtanya16/leetcode/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/singhtanya16/leetcode/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/singhtanya16/leetcode/tree/master/0079-word-search) |
 | [0994-rotting-oranges](https://github.com/singhtanya16/leetcode/tree/master/0994-rotting-oranges) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/singhtanya16/leetcode/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1992-find-all-groups-of-farmland](https://github.com/singhtanya16/leetcode/tree/master/1992-find-all-groups-of-farmland) |
@@ -321,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/singhtanya16/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/singhtanya16/leetcode/tree/master/0022-generate-parentheses) |
 | [0072-edit-distance](https://github.com/singhtanya16/leetcode/tree/master/0072-edit-distance) |
+| [0079-word-search](https://github.com/singhtanya16/leetcode/tree/master/0079-word-search) |
 | [0151-reverse-words-in-a-string](https://github.com/singhtanya16/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0208-implement-trie-prefix-tree](https://github.com/singhtanya16/leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0345-reverse-vowels-of-a-string](https://github.com/singhtanya16/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
@@ -384,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/singhtanya16/leetcode/tree/master/0079-word-search) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/singhtanya16/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/singhtanya16/leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/singhtanya16/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -483,6 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/singhtanya16/leetcode/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/singhtanya16/leetcode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/singhtanya16/leetcode/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/singhtanya16/leetcode/tree/master/0079-word-search) |
 | [0216-combination-sum-iii](https://github.com/singhtanya16/leetcode/tree/master/0216-combination-sum-iii) |
 ## Bracket Sequences
 |  |
