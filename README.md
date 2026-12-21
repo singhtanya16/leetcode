@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/singhtanya16/leetcode/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/singhtanya16/leetcode/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/singhtanya16/leetcode/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/singhtanya16/leetcode/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/singhtanya16/leetcode/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/singhtanya16/leetcode/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/singhtanya16/leetcode/tree/master/0051-n-queens) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/singhtanya16/leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/singhtanya16/leetcode/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/singhtanya16/leetcode/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/singhtanya16/leetcode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/singhtanya16/leetcode/tree/master/0075-sort-colors) |
 | [0151-reverse-words-in-a-string](https://github.com/singhtanya16/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/singhtanya16/leetcode/tree/master/0189-rotate-array) |
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0010-regular-expression-matching](https://github.com/singhtanya16/leetcode/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/singhtanya16/leetcode/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/singhtanya16/leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/singhtanya16/leetcode/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/singhtanya16/leetcode/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/singhtanya16/leetcode/tree/master/0072-edit-distance) |
@@ -559,6 +562,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/singhtanya16/leetcode/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/singhtanya16/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0394-decode-string](https://github.com/singhtanya16/leetcode/tree/master/0394-decode-string) |
 | [0735-asteroid-collision](https://github.com/singhtanya16/leetcode/tree/master/0735-asteroid-collision) |
@@ -587,6 +591,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/singhtanya16/leetcode/tree/master/0042-trapping-rain-water) |
 | [0739-daily-temperatures](https://github.com/singhtanya16/leetcode/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/singhtanya16/leetcode/tree/master/0901-online-stock-span) |
 | [2104-sum-of-subarray-ranges](https://github.com/singhtanya16/leetcode/tree/master/2104-sum-of-subarray-ranges) |
