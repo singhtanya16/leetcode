@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/singhtanya16/leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/singhtanya16/leetcode/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/singhtanya16/leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0118-pascals-triangle](https://github.com/singhtanya16/leetcode/tree/master/0118-pascals-triangle) |
 | [0136-single-number](https://github.com/singhtanya16/leetcode/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/singhtanya16/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/singhtanya16/leetcode/tree/master/0162-find-peak-element) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/singhtanya16/leetcode/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/singhtanya16/leetcode/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/singhtanya16/leetcode/tree/master/0072-edit-distance) |
+| [0118-pascals-triangle](https://github.com/singhtanya16/leetcode/tree/master/0118-pascals-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/singhtanya16/leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/singhtanya16/leetcode/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/singhtanya16/leetcode/tree/master/0198-house-robber) |
