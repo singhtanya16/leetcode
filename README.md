@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/singhtanya16/leetcode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/singhtanya16/leetcode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/singhtanya16/leetcode/tree/master/0056-merge-intervals) |
+| [0064-minimum-path-sum](https://github.com/singhtanya16/leetcode/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/singhtanya16/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/singhtanya16/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/singhtanya16/leetcode/tree/master/0075-sort-colors) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/singhtanya16/leetcode/tree/master/0048-rotate-image) |
+| [0064-minimum-path-sum](https://github.com/singhtanya16/leetcode/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/singhtanya16/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/singhtanya16/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/singhtanya16/leetcode/tree/master/0079-word-search) |
@@ -219,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/singhtanya16/leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/singhtanya16/leetcode/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/singhtanya16/leetcode/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/singhtanya16/leetcode/tree/master/0064-minimum-path-sum) |
 | [0072-edit-distance](https://github.com/singhtanya16/leetcode/tree/master/0072-edit-distance) |
 | [0118-pascals-triangle](https://github.com/singhtanya16/leetcode/tree/master/0118-pascals-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/singhtanya16/leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
