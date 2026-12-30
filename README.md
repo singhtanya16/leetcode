@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/singhtanya16/leetcode/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/singhtanya16/leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0268-missing-number](https://github.com/singhtanya16/leetcode/tree/master/0268-missing-number) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/singhtanya16/leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [1202-smallest-string-with-swaps](https://github.com/singhtanya16/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1207-unique-number-of-occurrences](https://github.com/singhtanya16/leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1657-determine-if-two-strings-are-close](https://github.com/singhtanya16/leetcode/tree/master/1657-determine-if-two-strings-are-close) |
@@ -399,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/singhtanya16/leetcode/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/singhtanya16/leetcode/tree/master/0394-decode-string) |
 | [0399-evaluate-division](https://github.com/singhtanya16/leetcode/tree/master/0399-evaluate-division) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/singhtanya16/leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0443-string-compression](https://github.com/singhtanya16/leetcode/tree/master/0443-string-compression) |
 | [0649-dota2-senate](https://github.com/singhtanya16/leetcode/tree/master/0649-dota2-senate) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/singhtanya16/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -522,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/singhtanya16/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/singhtanya16/leetcode/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/singhtanya16/leetcode/tree/master/0239-sliding-window-maximum) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/singhtanya16/leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0643-maximum-average-subarray-i](https://github.com/singhtanya16/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [1004-max-consecutive-ones-iii](https://github.com/singhtanya16/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/singhtanya16/leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
