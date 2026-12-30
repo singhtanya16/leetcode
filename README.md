@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/singhtanya16/leetcode/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/singhtanya16/leetcode/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/singhtanya16/leetcode/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/singhtanya16/leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/singhtanya16/leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/singhtanya16/leetcode/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/singhtanya16/leetcode/tree/master/0319-bulb-switcher) |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/singhtanya16/leetcode/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/singhtanya16/leetcode/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/singhtanya16/leetcode/tree/master/0064-minimum-path-sum) |
+| [0070-climbing-stairs](https://github.com/singhtanya16/leetcode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/singhtanya16/leetcode/tree/master/0072-edit-distance) |
 | [0118-pascals-triangle](https://github.com/singhtanya16/leetcode/tree/master/0118-pascals-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/singhtanya16/leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -712,6 +714,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/singhtanya16/leetcode/tree/master/0070-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/singhtanya16/leetcode/tree/master/1137-n-th-tribonacci-number) |
 ## Quickselect
 |  |
